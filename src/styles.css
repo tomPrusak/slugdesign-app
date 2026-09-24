@@ -10,6 +10,9 @@ body {
   padding: 0;
 }
 @theme {
+  /* gray color set */
+  --color-sluggray-300: #333333;
+
   /* orange color set */
   --color-slugorange-100: #cd861e;
   --color-slugornage-200: #d9420b;
