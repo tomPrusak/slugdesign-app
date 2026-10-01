@@ -3,10 +3,12 @@
   <div class="drawer-content flex flex-col">
     <!-- Navbar -->
     <div class="navbar bg-sluggray-300 text-white w-full">
-      <div class="w-full max-w-4xl mx-auto flex items-center justify-between px-4">
+      <div class="w-full s-container-width mx-auto flex items-center justify-between px-4">
         <div class="mx-2 flex-1 px-2">
           <a routerLink="" routerLinkActive="active">
-            <img [src]="imageUrl()" alt="Logo Slug Design" />
+            @if (logoUrl$ | async; as logoUrl) {
+              <img [src]="logoUrl" alt="Logo Slug Design" />
+            }
           </a>
         </div>
 
@@ -52,6 +54,15 @@
         </div>
       </div>
     </div>
+    @if (images$ | async; as images) {
+      @if (images.length > 0) {
+        <section aria-label="Image gallery" class="mx-auto grid w-full max-w-6xl grid-cols-2 gap-3 p-4 sm:grid-cols-3 lg:grid-cols-4">
+          @for (imageUrl of images; track imageUrl; let index = $index) {
+            <img [src]="imageUrl" [alt]="'Image ' + (index + 1)" class="h-auto w-full rounded object-cover" />
+          }
+        </section>
+      }
+    }
     <!-- Page content here -->
     <ng-content></ng-content>
   </div>

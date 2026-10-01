@@ -1,14 +1,40 @@
 /* You can add global styles to this file, and also import other style files */
 
+:root {
+  --container-4x1: 896px;
+  /* max-w-4xl */
+}
 @import 'tailwindcss';
 @plugin "daisyui";
 
+/* ----------------------CUSTOM FONTS----------------- */
+@font-face {
+  font-family: 'Sebastian-Light';
+  src: url('/assets/fonts/Sebastian-Light.ttf') format('truetype');
+  font-display: swap;
+}
 
-@import './assets/fonts/font.css';
+@font-face {
+  font-family: 'Dessau-Medium';
+  src: url('/assets/fonts/Dessau-Medium.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dessau-DemiBold';
+  src: url('/assets/fonts/Dessau-DemiBold.ttf') format('truetype');
+  font-display: swap;
+}
+/* ---------------------------------------- */
 html,
 body {
   padding: 0;
 }
+
+body {
+  font-family: 'Sebastian-Light', Helvetica, Roboto, Arial, sans-serif;
+}
+
 @theme {
   /* gray color set */
   --color-sluggray-300: #333333;
@@ -32,7 +58,7 @@ body {
 
   h1,
   h2 {
-    font-family: Dessau-Medium, Helvetica, Roboto, Arial, sans-serif !important;
+    font-family: 'Dessau-Medium', Helvetica, Roboto, Arial, sans-serif !important;
   }
 
   a,
@@ -40,11 +66,11 @@ body {
   h4,
   h5,
   h6 {
-    font-family: Sebastian-Light, Helvetica, Roboto, Arial, sans-serif!important;
+    font-family: 'Sebastian-Light', Helvetica, Roboto, Arial, sans-serif !important;
   }
 
   h1 {
-    font-size: var(--text-2xl);
+    font-size: var(--text-5xl);
   }
   h2 {
     font-size: var(--text-5xl);
@@ -55,25 +81,34 @@ body {
   /* ---------------------------------------- */
   p,
   button {
-    font-family: Sebastian-Light, Helvetica, Roboto, Arial, sans-serif !important;
+    font-family: 'Sebastian-Light', Helvetica, Roboto, Arial, sans-serif !important;
   }
-
-  /* ----------------SPECIAL TEXT WRAP------------------------ */
 }
-em {
-  font-style: normal;
-}
-/* Emphasized text */
 
-em.or {
+/* ----------------CUSTOM GLOBAL CLASSES------------------------ */
+
+@utility s-container-width {
+  max-width: var(--container-4x1);
+}
+/* ----------------COLOR WRAPPERS------------------------ */
+@utility s-or-100 {
   color: var(--color-slugorange-100);
 }
-em.or2 {
+@utility s-or-200 {
   color: var(--color-slugornage-200);
 }
-em.gr {
+@utility s-or-300 {
+  color: var(--color-slugorange-300);
+}
+@utility s-gr-100 {
+  color: var(--color-sluggreen-100);
+}
+@utility s-gr-200 {
+  color: var(--color-sluggreen-200);
+}
+@utility s-gr-300 {
   color: var(--color-sluggreen-300);
 }
-em.bl {
+@utility s-bl-100 {
   color: var(--color-slugblue-100);
 }

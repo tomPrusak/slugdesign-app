@@ -1,0 +1,50 @@
+<!-- background -->
+@if (bgImages()[IMG.sky]; as sky) {
+  <section
+    class="h-160.25 relative bg-repeat-x border-black border-b-5 bg-blue-300"
+    [style.background-image]="'url(' + sky + ')'"
+  >
+    <div class="w-full s-container-width mx-auto flex items-center justify-between px-4">
+      <div class="mx-2 flex-1 px-2 z-100 text-white">
+        <h1
+          class="leading-none tracking-normal text-shadow-lg"
+          [innerHTML]="'bannerSection.header' | translate"
+        ></h1>
+      </div>
+    </div>
+    @if (bgImages()[IMG.sun]; as sun) {
+      <div class="absolute top-7.5 right-7.5"><img [src]="sun" alt="Top Banner sun" /></div>
+    }
+    <!-- @if (bgImages()[IMG.clouds]; as clouds) {
+      <div
+        class="absolute h-[157px] w-full top-30 bg-no-repeat moving"
+        [style.background-image]="'url(' + clouds + ')'"
+      ></div>
+    } -->
+    @if (bgImages()[IMG.mountainBack]; as mountainBack) {
+      <div
+        class="absolute h-[385px] w-full bottom-0 bg-repeat-x"
+        [style.background-image]="'url(' + mountainBack + ')'"
+      ></div>
+    }
+    @if (bgImages()[IMG.mountainFront]; as mountainFront) {
+      <div
+        class="absolute h-[445px] w-full bottom-0 bg-repeat-x"
+        [style.background-image]="'url(' + mountainFront + ')'"
+      ></div>
+    }
+    @if (bgImages()[IMG.land]; as land) {
+      <div
+        class="absolute h-29.25 w-full bottom-0 bg-repeat-x"
+        [style.background-image]="'url(' + land + ')'"
+      ></div>
+    }
+    @if (bgImages()[IMG.house]; as house) {
+      <div class="absolute bottom-0 right-0 shrink-0 w-270.25 h-74.5">
+        <img [src]="house" alt="Top Banner house" />
+      </div>
+    }
+  </section>
+}
+
+<!-- {{ sectionImages() | json }} -->

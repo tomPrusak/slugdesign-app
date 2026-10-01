@@ -1,0 +1,13 @@
+.moving {
+  animation: move 20s linear infinite ;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(1000px);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
