@@ -10,6 +10,6 @@ import { TranslatePipe } from '../../../../core/i18n/i18n.pipe';
   styleUrl: './section-info.css',
 })
 export class SectionInfo {
-  IMG = IMAGE_GLOBAL;
-  readonly bgImages = input<Partial<Record<keyof typeof this.IMG, string>>>({});
+  GLIMG = IMAGE_GLOBAL;
+  readonly GLbgImages = input<Partial<Record<keyof typeof this.GLIMG, string>>>({});
 }

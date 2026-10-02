@@ -12,6 +12,4 @@ import { TranslatePipe } from '../../../../core/i18n/i18n.pipe';
 export class SectionBanner {
   IMG = IMAGE_TOP_BANNER;
   readonly bgImages = input<Partial<Record<keyof typeof this.IMG, string>>>({});
-
-  ngOnInit(): void {}
 }

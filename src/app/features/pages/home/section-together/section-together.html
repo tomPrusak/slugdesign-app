@@ -1,0 +1,63 @@
+<!-- background -->
+
+@if (GLbgImages()[GLIMG.repStone]; as repStone) {
+  <section
+    class="relative bg-repeat border-black border-b-5 bg-black"
+    [style.background-image]="'url(' + repStone + ')'"
+  >
+    @if (bgImages()[IMG.repUnderWater]; as repUnderWater) {
+      <div
+        class="relative bg-repeat-x border-black border-b-5 bg-black h-[280px]"
+        [style.background-image]="'url(' + repUnderWater + ')'"
+      ></div>
+    }
+    <div class="grid grid-cols-2">
+      @if (bgImages()[IMG.bottomOfficeLeft]; as bottomOfficeLeft) {
+        <div class="relative shrink-0">
+          <img [src]="bottomOfficeLeft" alt="Top Banner house" />
+        </div>
+      }
+      @if (bgImages()[IMG.bottomOfficeRight]; as bottomOfficeRight) {
+        <div class="relative shrink-0">
+          <img [src]="bottomOfficeRight" alt="Top Banner house" />
+        </div>
+      }
+    </div>
+
+    @if (bgImages()[IMG.repFloor]; as repFloor) {
+      <div
+        class="relative bg-repeat-x border-black border-b-5 bg-black h-[49px]"
+        [style.background-image]="'url(' + repFloor + ')'"
+      ></div>
+    }
+  </section>
+}
+@if (GLbgImages()[GLIMG.bgNoise]; as bgNoise) {
+  <section
+    class="relative bg-repeat-x border-black border-b-5 bg-black"
+    [style.background-image]="'url(' + bgNoise + ')'"
+  >
+    <div class="w-full s-container-width mx-auto flex items-center justify-between">
+      <div class="mx-2 flex-1 px-2 z-100 text-white text-center py-[50px]">
+        <hgroup>
+          <h3 class="tracking-normal">
+            {{ 'togetherSection.header' | translate }}
+          </h3>
+          <p [innerHTML]="'togetherSection.subHeader' | translate"></p>
+        </hgroup>
+        <button
+          class="mt-5 bg-transparent hover:bg-white text-white font-semibold hover:text-black py-2 px-4 border border-white hover:border-transparent rounded"
+        >
+          Start the business with us
+        </button>
+      </div>
+    </div>
+
+    @if (GLbgImages()[GLIMG.repTriBlack]; as repTriBlack) {
+      <div
+        class="absolute h-[39px] w-full bottom-0 bg-repeat-x"
+        [style.background-image]="'url(' + repTriBlack + ')'"
+      ></div>
+    }
+  </section>
+}

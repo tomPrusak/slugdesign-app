@@ -47,6 +47,7 @@ export type ImageFileName = (typeof IMAGE_FILES)[keyof typeof IMAGE_FILES];
 export const IMAGE_GLOBAL = {
   bgNoise: 'bgNoise',
   repTriBlack: 'repTriBlack',
+  repStone: 'repStone',
 } as const;
 
 export const IMAGE_TOP_BANNER = {
@@ -61,4 +62,10 @@ export const IMAGE_TOP_BANNER = {
 
 export const IMAGE_HELLO = {
   responsiveMac: 'responsiveMac',
+} as const;
+export const IMAGE_TOGETHER = {
+  bottomOfficeRight: 'bottomOfficeRight',
+  bottomOfficeLeft: 'bottomOfficeLeft',
+  repUnderWater: 'repUnderWater',
+  repFloor: 'repFloor',
 } as const;

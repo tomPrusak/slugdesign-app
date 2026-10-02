@@ -1,0 +1,4 @@
+.section-together {
+  display: grid;
+  gap: 1rem;
+}

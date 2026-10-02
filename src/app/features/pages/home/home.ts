@@ -1,13 +1,15 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { SectionBanner } from './section-banner/section-banner';
 import { ImagesService } from '../../services/images-service';
-import { IMAGE_GLOBAL, IMAGE_HELLO, IMAGE_TOP_BANNER } from '../../../shared/enums/images.enums';
+import { IMAGE_GLOBAL, IMAGE_HELLO, IMAGE_TOP_BANNER, IMAGE_TOGETHER } from '../../../shared/enums/images.enums';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { SectionInfo } from './section-info/section-info';
 import { SectionHello } from './section-hello/section-hello';
+import { SectionTogether } from './section-together/section-together';
+import { Footer } from '../../../shared/footer/footer';
 
 @Component({
-  imports: [SectionBanner, SectionInfo, SectionHello],
+  imports: [SectionBanner, SectionInfo, SectionHello, SectionTogether, Footer],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
@@ -23,8 +25,9 @@ export class Home {
   });
 
   readonly topBannerImages = this.getSectionImages(IMAGE_TOP_BANNER);
-  readonly infoImages = this.getSectionImages(IMAGE_GLOBAL);
+  readonly GLImages = this.getSectionImages(IMAGE_GLOBAL);
   readonly helloImages = this.getSectionImages(IMAGE_HELLO);
+  readonly togetherImages = this.getSectionImages(IMAGE_TOGETHER);
 
 
   // get images for specific section

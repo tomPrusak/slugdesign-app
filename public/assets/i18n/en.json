@@ -10,5 +10,13 @@
     "header": "Hello",
     "subHeader": "We are creative thinkers with a focus on modern web production. We use the latest tools available to help build your brand's digital presence.",
     "content": "Slugdesign.ie was set up as a service, not just to offer amazing website design and graphics, but to get your site found by practical SEO tactics, written content, and social media integration. We offer the complete all in one package."
+  },
+  "togetherSection": {
+    "header": "Let's make something great together",
+    "subHeader": "Get in touch with us and send some basic info for a quick quote"
+  },
+
+  "footer": {
+    "text": "© Drew & Coded by slugdesign. Freelance Design, Kerry 2015. All rights reserved."
   }
 }

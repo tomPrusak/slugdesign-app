@@ -1,5 +1,10 @@
 <div>
   <app-section-banner [bgImages]="topBannerImages()"></app-section-banner>
-  <app-section-info [bgImages]="infoImages()"></app-section-info>
+  <app-section-info [GLbgImages]="GLImages()"></app-section-info>
   <app-section-hello [bgImages]="helloImages()"></app-section-hello>
+  <app-section-together
+    [bgImages]="togetherImages()"
+    [GLbgImages]="GLImages()"
+  ></app-section-together>
+  <app-footer> </app-footer>
 </div>

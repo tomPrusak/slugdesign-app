@@ -52,6 +52,19 @@ body {
   /* blue color set */
   --color-slugblue-100: #3498db;
 }
+@plugin "daisyui/theme" {
+  name: "slugTheme";
+  default: true;
+
+  --color-primary: #cd861e;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #ec4899;
+  --color-secondary-content: #ffffff;
+
+  --color-accent: #14b8a6;
+  --color-accent-content: #ffffff;
+}
 
 @layer base {
   /* ----------------------HEADERS STYLE------------------ */

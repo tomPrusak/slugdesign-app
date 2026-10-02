@@ -1,23 +1,32 @@
 <section class="relative bg-repeat-x bg-black">
   <div class="w-full s-container-width mx-auto flex items-center justify-between py-[50px]">
-    <div class="mx-2 flex-1 px-2 z-100 text-center text-white">
-      <hgroup>
+    <div class="mx-2 flex-1 px-2 z-100 text-white">
+      <hgroup class="just">
         <h2 class="tracking-normal">
           {{ 'helloSection.header' | translate }}
         </h2>
         <p [innerHTML]="'helloSection.subHeader' | translate"></p>
       </hgroup>
+      <div class="grid grid-cols-2">
+        <p>
+          {{ 'helloSection.content' | translate }}
+        </p>
 
-      <p>
-        {{ 'helloSection.content' | translate }}
-      </p>
+        @if (bgImages()[IMG.responsiveMac]; as responsiveMac) {
+          <div class="w-270.25 h-74.5">
+            <img [src]="responsiveMac" alt="Top Banner house" />
+          </div>
+        }
+      </div>
+      <div class='justify-center flex'>
+
+        <button class='btn btn-neutral text-white btn-outline'>content</button>
+        <button class='btn'>content</button>
+
+
+      </div>
     </div>
   </div>
-  <!-- @if (bgImages()[IMG.responsiveMac]; as responsiveMac) {
-      <div class="absolute bottom-0 right-0 shrink-0 w-270.25 h-74.5">
-        <img [src]="responsiveMac" alt="Top Banner house" />
-      </div>
-    } -->
 </section>
 
 <!-- {{ sectionImages() | json }} -->
