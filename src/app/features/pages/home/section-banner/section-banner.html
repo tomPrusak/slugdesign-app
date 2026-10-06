@@ -4,14 +4,16 @@
     class="h-160.25 relative bg-repeat-x border-black border-b-5 bg-blue-300"
     [style.background-image]="'url(' + sky + ')'"
   >
-    <div class="w-full s-container-width mx-auto flex items-center justify-between px-4">
+    <app-content-text [headerType]="'h1'" [headerText]="'bannerSection.header'"></app-content-text>
+
+    <!-- <div class="w-full s-container-width mx-auto flex items-center justify-between px-4">
       <div class="mx-2 flex-1 px-2 z-100 text-white">
         <h1
           class="leading-none tracking-normal text-shadow-lg"
           [innerHTML]="'bannerSection.header' | translate"
         ></h1>
       </div>
-    </div>
+    </div> -->
     @if (bgImages()[IMG.sun]; as sun) {
       <div class="absolute top-7.5 right-7.5"><img [src]="sun" alt="Top Banner sun" /></div>
     }

@@ -9,14 +9,31 @@
   "helloSection": {
     "header": "Hello",
     "subHeader": "We are creative thinkers with a focus on modern web production. We use the latest tools available to help build your brand's digital presence.",
-    "content": "Slugdesign.ie was set up as a service, not just to offer amazing website design and graphics, but to get your site found by practical SEO tactics, written content, and social media integration. We offer the complete all in one package."
+    "content": "Slugdesign.ie was set up as a service, not just to offer amazing website design and graphics, but to get your site found by practical SEO tactics, written content, and social media integration. We offer the complete all in one package.",
+    "button1Text": "Contact Us",
+    "button2Text": "Discover More About Slugdesing !"
+  },
+  "teamSection": {
+    "header": "Meet Our Team",
+    "content": "Who are we? Some information about us.",
+    "button1Text": "See Who We Are",
+    "button2Text": "Services We Offer"
+  },
+  "designSection": {
+    "header": "Design, Development, Online advertising …",
+    "subHeader": "We Are Constantly Innovating,To Make A Better Website For You!",
+    "button1Text": "Want To See More ?",
+
+    "content": "At SlugDesign, we always take care to understand the business we are representing, and we work closely with our clients to Build websites to exact specifications. At SlugDesign will craft a contemporary and unique website just for you."
   },
   "togetherSection": {
     "header": "Let's make something great together",
-    "subHeader": "Get in touch with us and send some basic info for a quick quote"
+    "subHeader": "Get in touch with us and send some basic info for a quick quote",
+    "button1Text": "Start the business with us",
+    "content": "Question or comments? Drinks or coffee?Our email is"
   },
 
   "footer": {
-    "text": "© Drew & Coded by slugdesign. Freelance Design, Kerry 2015. All rights reserved."
+    "content": "© Drew & Coded by slugdesign. Freelance Design, Kerry 2015. All rights reserved."
   }
 }

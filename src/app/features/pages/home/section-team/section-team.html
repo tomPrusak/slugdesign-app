@@ -1,4 +1,49 @@
-<section aria-labelledby="section-team-title" class="section-team">
-  <h2 id="section-team-title">{{ title() }}</h2>
-  <p>{{ description() }}</p>
+<!-- background -->
+
+@if (bgImages()[IMG.repKex]; as repKex) {
+  <div class="bg-repeat-x w-full h-[93px]" [style.background-image]="'url(' + repKex + ')'"></div>
+  <section class="bg-[#20100c]">
+    <app-content-text
+      [headerType]="'h1'"
+      [headerText]="'teamSection.header'"
+      [contentText]="'teamSection.content'"
+    ></app-content-text>
+  </section>
+}
+
+@if (GLbgImages()[GLIMG.repStone]; as repStone) {
+  <section class="bg-repeat bg-[#111010]" [style.background-image]="'url(' + repStone + ')'">
+    @if (bgImages()[IMG.repCaveStal]; as repCaveStal) {
+      <div
+        class="bg-repeat-x w-full h-[49px]"
+        [style.background-image]="'url(' + repCaveStal + ')'"
+      ></div>
+    }
+    @if (bgImages()[IMG.repCaveMountain]; as repCaveMountain) {
+      <div
+        class="bg-repeat-x w-full h-[223px]"
+        [style.background-image]="'url(' + repCaveMountain + ')'"
+      >
+        @if (bgImages()[IMG.anCaveSigns]; as anCaveSigns) {
+          <div class="w-full h-[148px]">
+            <img [src]="anCaveSigns" alt="Top Banner house" />
+          </div>
+        }
+      </div>
+    }
+
+    @if (bgImages()[IMG.repCaveStal]; as repCaveStal) {
+      <div
+        class="bg-repeat-x scale-y-[-1] w-full h-[48px]"
+        [style.background-image]="'url(' + repCaveStal + ')'"
+      ></div>
+    }
+  </section>
+}
+
+<section class="bg-[#20100c]">
+  <app-content-text
+    [button1Text]="'teamSection.button1Text'"
+    [button2Text]="'teamSection.button2Text'"
+  ></app-content-text>
 </section>

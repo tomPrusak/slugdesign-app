@@ -1,4 +1,23 @@
-<section aria-labelledby="section-design-title" class="section-design">
-  <h2 id="section-design-title">{{ title() }}</h2>
-  <p>{{ description() }}</p>
+<!-- background -->
+
+@if (bgImages()[IMG.anRiver]; as anRiver) {
+  <div
+    class="relative bg-repeat-x w-full h-[49px] bg-[#20100c]"
+    [style.background-image]="'url(' + anRiver + ')'"
+  ></div>
+}
+<section class="bg-linear-to-b from-[#009fb7] to-[#11708a]">
+  <app-content-text
+    [headerType]="'h1'"
+    [headerText]="'designSection.header'"
+    [subheaderText]="'designSection.subHeader'"
+    [contentText]="'designSection.content'"
+    [button1Text]="'designSection.button1Text'"
+  ></app-content-text>
+
+  @if (bgImages()[IMG.anBubleFire]; as anBubleFire) {
+    <div class="relative shrink-0 opacity-10 h-[348px] flex justify-center">
+      <img [src]="anBubleFire" alt="Top Banner house" />
+    </div>
+  }
 </section>

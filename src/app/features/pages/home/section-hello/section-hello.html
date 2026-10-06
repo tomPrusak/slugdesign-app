@@ -1,6 +1,19 @@
 <section class="relative bg-repeat-x bg-black">
-  <div class="w-full s-container-width mx-auto flex items-center justify-between py-[50px]">
+  <app-content-text
+    [headerType]="'h2'"
+    [headerText]="'helloSection.header'"
+    [subheaderText]="'helloSection.subHeader'"
+    [contentText]="'helloSection.content'"
+    [button1Text]="'helloSection.button1Text'"
+    [button2Text]="'helloSection.button2Text'"
+  >
+  </app-content-text>
+
+  <!-- <div class="w-full s-container-width mx-auto flex items-center justify-between py-[50px]">
     <div class="mx-2 flex-1 px-2 z-100 text-white">
+
+
+
       <hgroup class="just">
         <h2 class="tracking-normal">
           {{ 'helloSection.header' | translate }}
@@ -26,7 +39,7 @@
 
       </div>
     </div>
-  </div>
+  </div> -->
 </section>
 
 <!-- {{ sectionImages() | json }} -->

@@ -1,0 +1,54 @@
+<div class="w-full s-container-width mx-auto flex items-center justify-between px-4">
+  <div class="mx-2 flex-1 px-2 z-100">
+    <div class="w-full s-container-width mx-auto flex items-center justify-between">
+      <div class="mx-2 flex-1 px-2 z-100 text-white text-center py-[50px]">
+        <hgroup>
+          @switch (headerType()) {
+            @case ('h1') {
+              <h1 class="tracking-normal" [innerHTML]="headerText() | translate"></h1>
+            }
+            @case ('h2') {
+              <h2 class="tracking-normal" [innerHTML]="headerText() | translate"></h2>
+            }
+            @case ('h3') {
+              <h3 class="tracking-normal" [innerHTML]="headerText() | translate"></h3>
+            }
+            @case ('h4') {
+              <h4 class="tracking-normal" [innerHTML]="headerText() | translate"></h4>
+            }
+            @case ('h5') {
+              <h5 class="tracking-normal" [innerHTML]="headerText() | translate"></h5>
+            }
+            @case ('h6') {
+              <h6 class="tracking-normal" [innerHTML]="headerText() | translate"></h6>
+            }
+
+            @default {
+              <h3 class="tracking-normal" [innerHTML]="headerText() | translate"></h3>
+            }
+          }
+          <p [innerHTML]="subheaderText() | translate"></p>
+        </hgroup>
+        @if (contentText()) {
+          <p [innerHTML]="contentText() | translate"></p>
+        }
+        <ng-content></ng-content>
+
+        @if (button1Text()) {
+          <button
+            class="mt-5 bg-transparent hover:bg-white text-white font-semibold hover:text-black py-2 px-4 border border-white hover:border-transparent rounded"
+          >
+            {{ button1Text() | translate }}
+          </button>
+        }
+        @if (button2Text()) {
+          <button
+            class="mt-5 bg-transparent hover:bg-white text-white font-semibold hover:text-black py-2 px-4 border border-white hover:border-transparent rounded"
+          >
+            {{ button2Text() | translate }}
+          </button>
+        }
+      </div>
+    </div>
+  </div>
+</div>

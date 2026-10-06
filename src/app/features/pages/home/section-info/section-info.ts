@@ -1,10 +1,9 @@
 import { Component, input } from '@angular/core';
 import { IMAGE_GLOBAL } from '../../../../shared/enums/images.enums';
-import { TranslatePipe } from '../../../../core/i18n/i18n.pipe';
+import { ContentText } from '../../../../shared/content-text/content-text';
 
 @Component({
-  imports: [TranslatePipe],
-
+  imports: [ContentText],
   selector: 'app-section-info',
   templateUrl: './section-info.html',
   styleUrl: './section-info.css',

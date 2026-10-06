@@ -1,7 +1,16 @@
 <!-- background -->
 @if (GLbgImages()[GLIMG.bgNoise]; as bgNoise) {
-  <section class="h-[370px] relative bg-repeat-x bg-gray-600"  [style.background-image]="'url(' + bgNoise + ')'">
-    <div class="w-full s-container-width mx-auto flex items-center justify-between py-[50px]">
+  <section
+    class="h-[370px] relative bg-repeat-x bg-gray-600"
+    [style.background-image]="'url(' + bgNoise + ')'"
+  >
+    <app-content-text
+      [headerType]="'h3'"
+      [headerText]="'infoSection.header'"
+      [contentText]="'infoSection.content'"
+    ></app-content-text>
+
+    <!-- <div class="w-full s-container-width mx-auto flex items-center justify-between py-[50px]">
       <div class="mx-2 flex-1 px-2 z-100 text-center text-white">
         <h3
           class="tracking-normal"
@@ -9,7 +18,7 @@
         ></h3>
         <p [innerHTML]="'infoSection.content' | translate"></p>
       </div>
-    </div>
+    </div> -->
     @if (GLbgImages()[GLIMG.repTriBlack]; as repTriBlack) {
       <div
         class="absolute h-[39px] w-full bottom-0 bg-repeat-x"
